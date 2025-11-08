@@ -1,0 +1,20 @@
+<%- include('../partials/sidebar') %>
+
+    <main class="main">
+        <div class="tasks__container">
+            <h1 class="task-list__title">Hello, <%= user.firstname %>
+                    <%= user.lastname %>! &#128075 <span class="date">Today: <%= currentDate %></span>
+            </h1>
+
+            <%- include('../partials/task-list') %>
+        </div>
+
+
+        <%- include('../partials/new-item-button') %>
+
+    </main>
+    <%- include('../partials/logout') %>
+    <div id="toast-container" class="toast-container"></div>
+
+        <script type="module" src="/js/main.js"></script>
+        <script type="module" src="/js/components/sidebar-toggle.js"></script>

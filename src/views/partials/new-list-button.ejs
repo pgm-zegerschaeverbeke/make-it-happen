@@ -1,0 +1,32 @@
+<div id="new-category-modal" class="modal hidden">
+    <div class="modal-content">
+        <span class="close">&times;</span>
+        <form id="new-category-form" class="form">
+            <label>
+                <span>Label:</span>
+                <input type="text" id="category-label" name="label" required />
+            </label>
+            <label>
+                <span>Color:</span>
+                <input type="color" id="category-color" name="color" value="#ff5733" />
+            </label>
+            <button type="submit" class="btn btn--submit-category">Add Category</button>
+        </form>
+    </div>
+</div>
+
+<div class="btn btn--new-list" id="new-list-button">
+    <svg width="24px" height="24px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+        <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
+        <g id="SVGRepo_iconCarrier">
+            <path d="M6 12H18M12 6V18" stroke="var(--neutrals-black)" stroke-width="3" stroke-linecap="round"
+                stroke-linejoin="round"></path>
+        </g>
+    </svg>
+    <p>Create new list</p>
+</div>
+
+<button type="button" class="btn btn--logout-small" aria-label="Log out">
+    <p>Log out</p>
+</button>

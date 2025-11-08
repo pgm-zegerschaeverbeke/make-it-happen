@@ -1,0 +1,15 @@
+const tableName = "tasks";
+
+export function up(knex) {
+  return knex.schema.alterTable(tableName, function (table) {
+    table.integer("category_id").notNullable();
+    table.foreign("category_id").references("categories.id").onDelete("CASCADE");
+  });
+}
+
+export function down(knex) {
+  return knex.schema.alterTable(tableName, function (table) {
+    table.dropForeign("category_id");
+    table.dropColumn("category_id");
+  });
+}

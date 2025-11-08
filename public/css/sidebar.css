@@ -1,0 +1,130 @@
+.sidebar {
+  /* position: absolute; */
+  display: flex;
+  flex-direction: row;
+  background-color: var(--background-sidebar);
+  border-radius: 0.5rem;
+  width: 100%;
+  padding: 1rem;
+  
+  @media screen and (min-width: 1024px) {
+    flex-direction: column;
+    height: calc(100vh - 2rem);
+    width: 23rem;
+    padding: 1.5rem 1rem;
+  }
+}
+
+.sidebar__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.hamburger {
+  display: flex;
+  cursor: pointer;
+}
+
+.close__list {
+  display: none;
+  cursor: pointer;
+  font-size: 2rem;
+  width: 2rem;
+  height: 2rem;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--background);
+  border-radius: 0.5rem;
+  font-weight: 700;
+  transition: all 0.3s ease-in-out;
+}
+
+.close__list:hover {
+  background-color: var(--neutrals-black);
+  color: var(--neutrals-white);
+}
+
+
+.sidebar__content {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  flex-grow: 1;
+
+}
+
+.sidebar__list {
+  flex-grow: 1;
+  display: none;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.sidebar__item {
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+  transition: all 0.3s ease-in-out;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: var(--neutrals-black);
+  position: relative;
+}
+
+.sidebar__item:hover {
+  background-color: var(--background);
+}
+
+.sidebar__item.active {
+  background-color: var(--background);
+}
+
+.category__left {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+@media screen and (min-width: 1024px) {
+  .hamburger,
+  .close__list {
+    display: none;
+  }
+
+  .sidebar__list {
+    display: flex !important;
+  }
+}
+
+.adjust-popup {
+  position: absolute;
+  background-color: var(--background);
+  bottom: -5rem;
+  right: 0;
+  padding: 0.5rem;
+  z-index: 100;
+  justify-content: center;
+  align-items: center;
+  border-radius: 0.5rem;
+  flex-direction: column;
+}
+
+.adjust-popup__item {
+  cursor: pointer;
+  width: 100%;
+  text-align: center;
+  padding: 0.2rem 0.5rem;
+  border-radius: 0.5rem;
+  transition: all 0.3s ease-in-out;
+}
+
+.adjust-popup__item:hover {
+  background-color: var(--background-sidebar);
+}
+
+.list__item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}

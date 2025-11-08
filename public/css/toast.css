@@ -1,0 +1,21 @@
+.toast-container {
+  position: fixed;
+  top: 1.25rem;
+  right: 1.25rem;
+  z-index: 9999;
+}
+
+.toast {
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.25rem;
+  margin-bottom: 0.625rem;
+  box-shadow: 0 0 0.5rem rgba(0,0,0,0.3);
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out;
+  max-width: 18.75rem;
+}
+
+.toast--error {
+  background-color: #f44336;
+  color: var(--neutrals-white);
+}

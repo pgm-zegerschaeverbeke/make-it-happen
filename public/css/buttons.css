@@ -1,0 +1,85 @@
+.btn {
+  padding: 0.75rem;
+  border-radius: 2rem;
+  cursor: pointer;
+  gap: 0.5rem;
+  display: flex;
+  transition: all 0.3s ease-in-out;
+}
+
+.btn:hover {
+  box-shadow: 0 0 0.5rem var(--neutrals-black);
+}
+
+
+.btn--new-list {
+  background-color: var(--background);
+  display: none;
+
+  @media screen and (min-width: 1024px) {
+    display: flex !important;
+  }
+}
+
+.btn--new-task {
+  position: fixed;
+  bottom: 2.5rem;
+  display: none;
+  background-color: var(--neutrals-black);
+  color: var(--neutrals-white);
+  width: calc(100% - 2rem);
+  justify-content: center;
+
+  @media screen and (min-width: 1024px) {
+    width: 32.5rem;
+  }
+}
+
+.btn--submit-task {
+  background-color: var(--background);
+  border: none;
+  justify-content: center;
+}
+
+.btn--submit-category {
+  background-color: var(--neutrals-black);
+  color: var(--neutrals-white);
+  border: none;
+  justify-content: center;
+}
+
+.btn--register-login {
+  background-color: var(--neutrals-black);
+  color: var(--neutrals-white);
+}
+
+.btn--logout-small {
+  border: 2px solid var(--background);
+  display: none;
+  justify-content: center;
+}
+
+.btn--logout-big {
+  background-color: var(--neutrals-white);
+  border: none;
+  position: fixed;
+  right: 2rem;
+  bottom: 2.5rem;
+  z-index: 1000;
+  display: none;
+
+  @media screen and (min-width: 1024px) {
+    display: flex;
+  }
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  margin: -1px;
+  padding: 0;
+  border: 0;
+}

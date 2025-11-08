@@ -1,0 +1,7 @@
+node_modules/
+.DS_Store
+.idea
+.vscode
+.env
+package-lock.json
+make-it-happen.sqlite3

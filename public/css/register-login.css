@@ -1,0 +1,155 @@
+/**
+ * Import other CSS
+ */
+
+@import url("reset.css");
+@import url("variables.css");
+@import url("buttons.css");
+
+html {
+  font-size: 100%;
+}
+
+body#authentication {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100vw;
+  height: 100vh;
+  background-color: var(--background);
+  font-family: var(--font-family);
+  padding: 1rem;
+}
+
+input {
+  border-radius: 0.5rem;
+  border: 1px solid var(--neutrals-grey);
+}
+
+input[type="text"] {
+  padding: 0.5rem;
+}
+
+
+.auth-container {
+  background-color: white;
+  box-sizing: border-box;
+  width: 100%;
+  padding: 1.5rem;
+  background-color: var(--background-sidebar);
+  border-radius: 0.5rem;
+
+  @media screen and (min-width: 500px) {
+    width: 25rem;
+  }
+}
+
+.auth-container h4 {
+  margin: 0 0 1.5rem 0;
+}
+
+.alert {
+  padding: 1rem;
+  margin-bottom: 20px;
+  background-color: white;
+  font-size: 0.8rem;
+  line-height: 1.5;
+  border: 1px solid black;
+}
+
+.alert.success {
+  border-color: green;
+  color: green;
+}
+
+.alert.danger {
+  border-color: red;
+  color: red;
+}
+
+form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+
+
+form .input-container label {
+  display: block;
+}
+
+form .input-container .error {
+  color: red;
+  font-size: 1rem;
+}
+
+.input-container input,
+.input-container select,
+.input-container textarea {
+  box-sizing: border-box;
+  display: block;
+  width: 100%;
+  padding: 0.5rem;
+  resize: vertical;
+}
+
+.input-container textarea {
+  min-height: 100px;
+}
+
+.footer-container {
+  display: flex;
+  margin-top: 2rem;
+  justify-content: space-between;
+}
+
+.footer-container a {
+  font-size: 0.9rem;
+  color: var(--neutrals-black);
+  text-decoration: none;
+  position: relative; /* Needed for pseudo-element */
+  transition: color 0.3s ease-in-out; /* Smooth color transition */
+}
+
+.footer-container a::after {
+  content: ""; 
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 100%;
+  height: 1px;
+  background-color: var(--neutrals-black);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s ease-in-out;
+}
+
+.footer-container a:hover {
+  color: var(--neutrals-black); 
+}
+
+.footer-container a:hover::after {
+  transform: scaleX(1);
+}
+
+.footer-container-right {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.5rem;
+
+}
+
+
+
+ul.form-errors {
+  padding: 7px 0 7px 10px;
+  background-color: lightcoral;
+  color: white;
+  margin-bottom: 20px;
+  font-size: 0.8rem;
+  list-style-type: disc;
+  list-style-position: inside;
+}
